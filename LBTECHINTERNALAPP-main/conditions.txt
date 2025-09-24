@@ -1,0 +1,41 @@
+### Grade A (New)
+- **Game Consoles**: Brand new and unused, in original packaging with all accessories.
+- **iPods**: Brand new and unused, in original packaging with all accessories.
+- **Phones**: Brand new and unused, in original packaging with all accessories.
+- **Laptops**: Brand new and unused, in original packaging with all accessories.
+- **Computers**: Brand new and unused, in original packaging with all accessories.
+
+### Grade B (Excellent)
+- **Game Consoles**: Like-new condition with minimal to no signs of use, all functions work perfectly.
+- **iPods**: Like-new condition with minimal to no signs of use, all functions work perfectly.
+- **Phones**: Like-new condition with minimal to no signs of use, all functions work perfectly.
+- **Laptops**: Like-new condition with minimal to no signs of use, all functions work perfectly.
+- **Computers**: Like-new condition with minimal to no signs of use, all functions work perfectly.
+
+### Grade C (Very Good)
+- **Game Consoles**: Some minor cosmetic imperfections but still in very good condition. All functions work correctly.
+- **iPods**: Some minor cosmetic imperfections but still in very good condition. All functions work correctly.
+- **Phones**: Some minor cosmetic imperfections but still in very good condition. All functions work correctly.
+- **Laptops**: Some minor cosmetic imperfections but still in very good condition. All functions work correctly.
+- **Computers**: Some minor cosmetic imperfections but still in very good condition. All functions work correctly.
+
+### Grade D (Good)
+- **Game Consoles**: Noticeable signs of use, such as scratches or scuffs, but still in good working condition. All functions work.
+- **iPods**: Noticeable signs of use, such as scratches or scuffs, but still in good working condition. All functions work.
+- **Phones**: Noticeable signs of use, such as scratches or scuffs, but still in good working condition. All functions work.
+- **Laptops**: Noticeable signs of use, such as scratches or scuffs, but still in good working condition. All functions work.
+- **Computers**: Noticeable signs of use, such as scratches or scuffs, but still in good working condition. All functions work.
+
+### Grade E (Fair)
+- **Game Consoles**: Significant wear and may have functional issues or missing accessories. Requires refurbishment or repair. Functional issues should be disclosed.
+- **iPods**: Significant wear and may have functional issues or missing accessories. Requires refurbishment or repair. Functional issues should be disclosed.
+- **Phones**: Significant wear and may have functional issues or missing accessories. Requires refurbishment or repair. Functional issues should be disclosed.
+- **Laptops**: Significant wear and may have functional issues or missing accessories. Requires refurbishment or repair. Functional issues should be disclosed.
+- **Computers**: Significant wear and may have functional issues or missing accessories. Requires refurbishment or repair. Functional issues should be disclosed.
+
+### Grade F (Faulty)
+- **Game Consoles**: Non-functional or major functional issues. May have significant cosmetic damage. Sold as-is and typically requires repair.
+- **iPods**: Non-functional or major functional issues. May have significant cosmetic damage. Sold as-is and typically requires repair.
+- **Phones**: Non-functional or major functional issues. May have significant cosmetic damage. Sold as-is and typically requires repair.
+- **Laptops**: Non-functional or major functional issues. May have significant cosmetic damage. Sold as-is and typically requires repair.
+- **Computers**: Non-functional or major functional issues. May have significant cosmetic damage. Sold as-is and typically requires repair.

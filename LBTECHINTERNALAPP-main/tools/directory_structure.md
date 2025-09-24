@@ -1,0 +1,56 @@
+- .idea/
+  - .gitignore
+  - LBTECH_INTERNALAPP.iml
+  - inspectionProfiles/
+    - profiles_settings.xml
+  - misc.xml
+  - modules.xml
+  - workspace.xml
+- Utils/
+  - DropBoxAPI.py
+  - __pycache__/
+    - DropBoxAPI.cpython-39.pyc
+    - dropbox_utils.cpython-39.pyc
+  - dropbox_utils.py
+- backups/
+  - maindev.py
+- main.py
+- pages/
+  - InventoryOptions/
+    - __pycache__/
+      - inventoryManagementPage.cpython-39.pyc
+    - add_item_page.py
+    - inventoryManagementPage.py
+    - refurbishment.db
+  - StaffOptions/
+    - __pycache__/
+      - add_staff_page.cpython-39.pyc
+      - delete_staff_page.cpython-39.pyc
+      - edit_staff_page.cpython-39.pyc
+      - staffManagementPage.cpython-39.pyc
+      - view_all_staff_page.cpython-39.pyc
+    - add_staff_page.py
+    - backup.py
+    - delete_staff_page.py
+    - edit_staff_page.py
+    - refurbishment.db
+    - staffManagementPage.py
+    - view_all_staff_page.py
+  - __pycache__/
+    - login_page.cpython-39.pyc
+    - main_menu_page.cpython-39.pyc
+  - login_page.py
+  - main_menu_page.py
+  - refurbishment.db
+- refurbishment.db
+- tools/
+  - OutputDB.py
+  - ProjectDirectory.py
+  - database.setup.py
+  - database_schema.md
+  - dbAdjustment.py
+  - directory_structure.md
+  - refurbishment.db
+  - testconnection.py
+  - your_database.db
+- user_database.db
